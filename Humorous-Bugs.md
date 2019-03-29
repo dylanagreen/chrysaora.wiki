@@ -1,0 +1,1 @@
+ - In an early version, designed to test the board representation, it was possible to make moves that went beyond the normal bounds of the board. This included a9, a10, a11, and so on, which all simply placed your pawn back on your first rank. Unfortunately, you also would end up taking your own piece, which meant all of a sudden you were down a rook.

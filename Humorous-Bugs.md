@@ -1,3 +1,3 @@
  - In an early version, designed to test the board representation, it was possible to make moves that went beyond the normal bounds of the board. This included a9, a10, a11, and so on, which all simply placed your pawn back on your first rank. Unfortunately, you also would end up taking your own piece, which meant all of a sudden you were down a rook.
  - Before searching was added Black would play a signature "8 pawn defense" where it just moved each pawn one at a time in succession a through h. Haven't really figured out why it did that. Update: I figured out it did that because it was the first move it generated.
-- When porting to Nim, I accidentally created a memory leak with regex objects.
+- When porting to Nim I accidentally created a memory leak with regex objects.

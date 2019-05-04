@@ -1,3 +1,5 @@
+**Tl;dr: Bad**
+
 The following page is a documentation of Chrysaora's results on the perft tests, to give a sense of how fast the move generation is.
 
 The initial move generation code, run on the start position of the board can do the following:

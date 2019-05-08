@@ -18,3 +18,12 @@ Number of nodes: 197281
 NPS: 34498.91317083066
 Time: 5.71847
 ```
+
+After implementing a piece list for faster piece lookup (with much time and effort, see commit [#daeebd4](https://github.com/dylanagreen/chrysaora/commit/daeebd4acb4d557b5c58dc62342b7d0ced1448ad)) I achieved a 4x speed up to the following:
+
+```
+Perft Position 1 depth 4
+Number of nodes: 197281
+NPS: 122212.3999610964
+Time: 1.614247
+```

@@ -27,3 +27,12 @@ Number of nodes: 197281
 NPS: 122212.3999610964
 Time: 1.614247
 ```
+
+Further improvements, mostly related to code refactoring such as moving castling bits to constants, rewriting a section of piece list updating, and rewriting a section of is_in_check (see commit [#807bbe5](https://github.com/dylanagreen/chrysaora/commit/807bbe512d4899d359eee0f8926d03694eb4f0ef)) resulted in an additional 20kpns speedup:
+
+```
+Perft Position 1 depth 4
+Number of nodes: 197281
+NPS: 142718.6580115705
+Time: 1.382307
+```

@@ -1,4 +1,4 @@
-**Tl;dr: Bad**
+**Tl;dr: Used to be really bad, now not so bad but still bad**
 
 The following page is a documentation of Chrysaora's results on the perft tests, to give a sense of how fast the move generation is.
 
@@ -35,4 +35,13 @@ Perft Position 1 depth 4
 Number of nodes: 197281
 NPS: 142718.6580115705
 Time: 1.382307
+```
+
+Implementing magic bitboards and a proper unmake move to use make-unmake rather than copy-make for checking move legality and removing moves that leave you in check (see commit [#1412f43](https://github.com/dylanagreen/chrysaora/commit/1412f43a2e9d63e964c2c157130dcf76da61f00d)) added another ~3x speedup.
+
+```
+Perft Position 1 depth 4
+Number of nodes: 197281
+NPS: 456030.3278972735
+Time: 0.432605
 ```

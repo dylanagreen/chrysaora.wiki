@@ -45,3 +45,11 @@ Number of nodes: 197281
 NPS: 456030.3278972735
 Time: 0.432605
 ```
+
+Implementing attack vectors for a quicker remove_moves_in_check added an additional 2x speedup (see commit [#c1b055c](https://github.com/dylanagreen/chrysaora/commit/c1b055c82e18352cf84be424152d2622710f99f1)):
+```
+Perft Position 1 depth 4
+Number of nodes: 197281
+NPS: 828598.4291654415
+Time: 0.23809
+```

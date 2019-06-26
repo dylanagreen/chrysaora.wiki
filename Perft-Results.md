@@ -2,7 +2,7 @@
 
 The following page is a documentation of Chrysaora's results on the perft tests, to give a sense of how fast the move generation is.
 
-The initial move generation code, run on the start position of the board can do the following:
+The initial move generation code, run on the start position of the board can do the rather embarrassing:
 ```
 Perft Position 1 depth 4
 Number of nodes: 197281
@@ -46,10 +46,28 @@ NPS: 456030.3278972735
 Time: 0.432605
 ```
 
-Implementing attack vectors for a quicker remove_moves_in_check added an additional 2x speedup (see commit [#c1b055c](https://github.com/dylanagreen/chrysaora/commit/c1b055c82e18352cf84be424152d2622710f99f1)):
+Implementing attack vectors for a quicker remove_moves_in_check added an additional nearly 2x speedup (see commit [#c1b055c](https://github.com/dylanagreen/chrysaora/commit/c1b055c82e18352cf84be424152d2622710f99f1)). The following was the best case performance, with no other jobs running, although Chrysaora typically averaged ~100knps less (around 740 knps):
 ```
 Perft Position 1 depth 4
 Number of nodes: 197281
 NPS: 828598.4291654415
 Time: 0.23809
+```
+
+Additionally removing extraneous code, for loops, and short algebraic from the internal move generation lead Chrysaora to average (general worst case performance) of ~850 kpns (see commit [#4aea775](https://github.com/dylanagreen/chrysaora/commit/4aea7751eb15f520f2e8c5c0523aac16f693b937)):
+
+```
+Perft Position 1 depth 4
+Number of nodes: 197281
+NPS: 850499.4417116818
+Time: 0.231959
+```
+
+Chrysaora was able to finally crack 1Mnps when I removed and replaced "in" with startsWith() and endsWith() which is far, far more efficient in operation (see commit [#7561c8b](https://github.com/dylanagreen/chrysaora/commit/7561c8b682f010b8cd39b0415275ea4758edcee6)):
+
+```
+Perft Position 1 depth 4
+Number of nodes: 197281
+NPS: 1123909.736741658
+Time: 0.175531
 ```

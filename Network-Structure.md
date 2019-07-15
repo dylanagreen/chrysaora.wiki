@@ -1,0 +1,4 @@
+This page documents the ever evolving network structure of Chrysaora's brain. Chrysaora's network is originally based on that of an experimental chess engine called [Giraffe](https://github.com/ianfab/Giraffe). Giraffe's network structure is outlined in the [thesis explaining the engine](https://arxiv.org/pdf/1509.01549.pdf), on pages 17-21. Giraffe used 363 input features to define a board state. The network was 3 layers, where each feature group was run through one hidden layer first, then the outputs of those were run through the next hidden layer. The layers used ReLu activation functions.
+
+## V 0.1.0: Pigeon
+This was the first major release and first that used a neural network. Network structure pending.

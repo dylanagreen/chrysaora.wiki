@@ -71,3 +71,11 @@ Number of nodes: 197281
 NPS: 1123909.736741658
 Time: 0.175531
 ```
+
+Chrysaora seemed to gain a few nps on Nim 1.2.0 (see commit []()):
+```
+Perft Position 1 depth 4
+Number of nodes: 197281
+NPS: 1286089.598164228
+Time: 0.153396
+```
